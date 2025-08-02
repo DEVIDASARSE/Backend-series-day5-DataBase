@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 function connectToDB() {
-    mongoose.connect("mongodb+srv://devidasarse01:gn49CQHbaixh8yWp@cluster0.epjek5o.mongodb.net/cohort", {
+    mongoose.connect("process.env.MONGODB_URL", {
      
     })
     .then(() => {
